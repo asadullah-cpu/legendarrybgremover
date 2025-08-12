@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ResumeFlow</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f7f9fc;
+      color: #1f1f1f;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: white;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h2 {
+      color: #2e6af0;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    nav a {
+      color: #333;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .btn {
+      background-color: #2e6af0;
+      color: white;
+      padding: 8px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #a855f7, #6366f1);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      margin-bottom: 30px;
+    }
+
+    .hero .hero-btns {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .hero .hero-btns a {
+      background-color: white;
+      color: #4b0082;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    /* Templates Section */
+    .templates-section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .templates-section h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .templates-section p {
+      color: #555;
+      margin-bottom: 40px;
+    }
+
+    .template-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+      text-align: left;
+    }
+
+    .card-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+
+    .blue { background: #2e6af0; }
+    .green { background: #22c55e; }
+    .purple { background: #a855f7; }
+    .gray { background: #6b7280; }
+
+    .card h4 {
+      font-size: 1.1rem;
+      margin-bottom: 5px;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: #555;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h2>ResumeFlow</h2>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Builder</a>
+      <a href="#">Templates</a>
+      <a href="#">Login</a>
+      <a class="btn" href="#">Sign Up</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Create Your Perfect Resume in Minutes</h1>
+    <p>Professional resume builder with modern templates, real-time preview,<br>and one-click export to PDF</p>
+    <div class="hero-btns">
+      <a href="#">Create Your Resume Now</a>
+    </div>
+  </section>
+
+  <!-- Template Section -->
+  <section class="templates-section">
+    <h2>Professional Resume Templates</h2>
+    <p>Choose from our collection of modern, ATS-friendly resume templates<br>designed by professionals</p>
+    <div class="template-cards">
+      <div class="card">
+        <div class="card-icon blue"></div>
+        <h4>Professional</h4>
+        <p>Clean and timeless design perfect for corporate roles</p>
+      </div>
+      <div class="card">
+        <div class="card-icon green"></div>
+        <h4>Modern</h4>
+        <p>Contemporary layout with subtle accent colors</p>
+      </div>
+      <div class="card">
+        <div class="card-icon purple"></div>
+        <h4>Creative</h4>
+        <p>Bold design for creative professionals and artists</p>
+      </div>
+      <div class="card">
+        <div class="card-icon gray"></div>
+        <h4>Minimalist</h4>
+        <p>Clean and focused design with maximum readability</p>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
